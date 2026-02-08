@@ -1,0 +1,153 @@
+{% extends "base.html" %} {% block title %}Главная - Flask SQLite App{% endblock
+%} {% block content %}
+<div class="row">
+  <div class="col-12">
+    <div class="jumbotron bg-light p-5 rounded">
+      <h1 class="display-4">📊 Flask SQLite Application</h1>
+      <p class="lead">
+        Полноценное веб-приложение с базой данных SQLite, демонстрирующее
+        возможности Flask и работу с данными.
+      </p>
+      <hr class="my-4" />
+      <p>
+        Управляйте пользователями, продуктами и заказами через удобный
+        веб-интерфейс.
+      </p>
+      <a class="btn btn-primary btn-lg" href="/users" role="button"
+        >👥 Управление пользователями</a
+      >
+      <a class="btn btn-success btn-lg" href="/products" role="button"
+        >🛒 Управление продуктами</a
+      >
+    </div>
+  </div>
+</div>
+
+<div class="row mt-5">
+  <div class="col-md-4 mb-4">
+    <div class="card h-100">
+      <div class="card-header bg-primary text-white">
+        <h5>👥 Пользователи</h5>
+      </div>
+      <div class="card-body">
+        <p>Полный CRUD функционал для управления пользователями:</p>
+        <ul>
+          <li>Добавление новых пользователей</li>
+          <li>Редактирование существующих</li>
+          <li>Поиск по имени и email</li>
+          <li>Статистика по возрастным группам</li>
+          <li>JSON API для каждого пользователя</li>
+        </ul>
+      </div>
+      <div class="card-footer">
+        <a href="/users" class="btn btn-outline-primary w-100"
+          >Перейти к пользователям</a
+        >
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-4 mb-4">
+    <div class="card h-100">
+      <div class="card-header bg-success text-white">
+        <h5>🛒 Продукты</h5>
+      </div>
+      <div class="card-body">
+        <p>Управление товарами и категориями:</p>
+        <ul>
+          <li>Добавление продуктов с ценами</li>
+          <li>Управление количеством на складе</li>
+          <li>Категоризация товаров</li>
+          <li>Связь с пользователями (продавцами)</li>
+          <li>Фильтрация по категориям</li>
+        </ul>
+      </div>
+      <div class="card-footer">
+        <a href="/products" class="btn btn-outline-success w-100"
+          >Перейти к продуктам</a
+        >
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-4 mb-4">
+    <div class="card h-100">
+      <div class="card-header bg-info text-white">
+        <h5>⚙️ Администрирование БД</h5>
+      </div>
+      <div class="card-body">
+        <p>Инструменты для работы с базой данных:</p>
+        <ul>
+          <li>Прямое выполнение SQL запросов</li>
+          <li>Просмотр структуры БД</li>
+          <li>Статистика по таблицам</li>
+          <li>Информация о размере БД</li>
+          <li>Просмотр последних изменений</li>
+        </ul>
+      </div>
+      <div class="card-footer">
+        <a href="/db_info" class="btn btn-outline-info w-100"
+          >Информация о БД</a
+        >
+        <a href="/sql_query" class="btn btn-outline-secondary w-100 mt-2"
+          >SQL Запросы</a
+        >
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="row mt-5">
+  <div class="col-12">
+    <div class="card">
+      <div class="card-header bg-dark text-white">
+        <h5>📈 Технологии проекта</h5>
+      </div>
+      <div class="card-body">
+        <div class="row text-center">
+          <div class="col-md-3 mb-3">
+            <div class="p-3 border rounded">
+              <h5>Flask</h5>
+              <p class="text-muted">Микрофреймворк для Python</p>
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="p-3 border rounded">
+              <h5>SQLite3</h5>
+              <p class="text-muted">Встроенная база данных</p>
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="p-3 border rounded">
+              <h5>Bootstrap 5</h5>
+              <p class="text-muted">Адаптивный дизайн</p>
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="p-3 border rounded">
+              <h5>Jinja2</h5>
+              <p class="text-muted">Шаблонизатор</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="row mt-4">
+  <div class="col-12">
+    <div class="alert alert-info">
+      <h5>🚀 Быстрый старт:</h5>
+      <ol>
+        <li>Установите зависимости: <code>pip install Flask faker</code></li>
+        <li>Запустите заполнение БД: <code>python seed.py</code></li>
+        <li>Запустите приложение: <code>python app.py</code></li>
+        <li>
+          Откройте <a href="http://localhost:5000">http://localhost:5000</a>
+        </li>
+      </ol>
+    </div>
+  </div>
+</div>
+{% endblock %}
